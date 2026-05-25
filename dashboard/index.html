@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI E-Commerce Growth Analytics Agent</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <p class="eyebrow">Codex-assisted data product</p>
+          <h1>AI E-Commerce Growth Analytics Agent</h1>
+        </div>
+        <nav class="nav-tabs" aria-label="Dashboard sections">
+          <button class="tab-button active" data-tab="overview" type="button">Overview</button>
+          <button class="tab-button" data-tab="funnel" type="button">Funnel</button>
+          <button class="tab-button" data-tab="retention" type="button">Retention</button>
+          <button class="tab-button" data-tab="segments" type="button">Segments</button>
+          <button class="tab-button" data-tab="anomalies" type="button">Anomalies</button>
+          <button class="tab-button" data-tab="brief" type="button">AI Brief</button>
+          <button class="tab-button" data-tab="methodology" type="button">Methodology</button>
+        </nav>
+        <div class="data-stamp">
+          <span>Coverage</span>
+          <strong id="coverageLabel">Loading...</strong>
+        </div>
+      </aside>
+
+      <main class="workspace">
+        <section class="topbar">
+          <div>
+            <p class="eyebrow">Large-scale behavior analytics</p>
+            <h2 id="pageTitle">Overview</h2>
+          </div>
+          <div class="refresh-pill">
+            <span>Generated</span>
+            <strong id="generatedAt">Loading...</strong>
+          </div>
+        </section>
+
+        <section id="status" class="status-panel" aria-live="polite">Loading dashboard data...</section>
+
+        <section id="overview" class="tab-panel active">
+          <div id="kpiGrid" class="kpi-grid"></div>
+          <div class="content-grid">
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Daily Activity</h3>
+                <span>Events, purchases, and estimated GMV</span>
+              </div>
+              <div id="trendChart" class="chart-frame"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-heading">
+                <h3>Top Categories</h3>
+                <span>Ranked by estimated GMV</span>
+              </div>
+              <div id="categoryList" class="rank-list"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="funnel" class="tab-panel">
+          <div class="content-grid">
+            <section class="panel">
+              <div class="panel-heading">
+                <h3>Event Funnel</h3>
+                <span>View to cart to purchase</span>
+              </div>
+              <div id="funnelSteps" class="funnel-steps"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-heading">
+                <h3>Conversion Rates</h3>
+                <span>Denominator-aware event rates</span>
+              </div>
+              <div id="rateGrid" class="rate-grid"></div>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Method Notes</h3>
+                <span>Computed from aggregate event counts</span>
+              </div>
+              <div id="funnelNotes" class="notes-grid"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="retention" class="tab-panel">
+          <div id="retentionGrid" class="kpi-grid"></div>
+          <div class="content-grid">
+            <section class="panel">
+              <div class="panel-heading">
+                <h3>Month-over-Month Flow</h3>
+                <span>Observed users only</span>
+              </div>
+              <div id="retentionFlow" class="funnel-steps"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-heading">
+                <h3>Interpretation Limits</h3>
+                <span>Dataset caveats</span>
+              </div>
+              <div id="retentionCaveats" class="notes-grid"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="segments" class="tab-panel">
+          <section class="panel full-width">
+            <div class="panel-heading">
+              <h3>Category Performance</h3>
+              <span>Minimum-volume filtered category aggregates</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Category</th>
+                    <th>Events</th>
+                    <th>Views</th>
+                    <th>Carts</th>
+                    <th>Purchases</th>
+                    <th>GMV</th>
+                    <th>Conv.</th>
+                  </tr>
+                </thead>
+                <tbody id="segmentsTable"></tbody>
+              </table>
+            </div>
+          </section>
+        </section>
+
+        <section id="anomalies" class="tab-panel">
+          <div class="content-grid">
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Anomaly Radar</h3>
+                <span id="anomalyMethod">Rolling baseline</span>
+              </div>
+              <div id="anomalyList" class="anomaly-list"></div>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Category Contribution</h3>
+                <span>Top anomaly decomposition</span>
+              </div>
+              <div id="attributionList" class="anomaly-list"></div>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Driver Evidence</h3>
+                <span>Price, user mix, and event mix checks</span>
+              </div>
+              <div id="driverEvidence" class="driver-grid"></div>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Price And Mix Diagnostics</h3>
+                <span>Top categories on the anomaly date</span>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Category</th>
+                      <th>Purchase Δ</th>
+                      <th>GMV Δ</th>
+                      <th>Avg price Δ</th>
+                      <th>Median price Δ</th>
+                      <th>User Δ</th>
+                    </tr>
+                  </thead>
+                  <tbody id="driverTable"></tbody>
+                </table>
+              </div>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Smartphone Brand Trend</h3>
+                <span>11/10-11/17 purchase GMV by brand</span>
+              </div>
+              <div id="brandTrendChart" class="chart-frame"></div>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Smartphone SKU Drivers</h3>
+                <span>Top product-level contribution</span>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Brand</th>
+                      <th>Product</th>
+                      <th>Purchase Δ</th>
+                      <th>GMV Δ</th>
+                      <th>Avg price Δ</th>
+                      <th>View Δ</th>
+                      <th>Cart Δ</th>
+                    </tr>
+                  </thead>
+                  <tbody id="skuDriverTable"></tbody>
+                </table>
+              </div>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Review Notes</h3>
+                <span>Flags are not root causes</span>
+              </div>
+              <div id="anomalyNotes" class="notes-grid"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="brief" class="tab-panel">
+          <div class="content-grid">
+            <section class="panel">
+              <div class="panel-heading">
+                <h3>Executive Summary</h3>
+                <span>Evidence-bound narrative</span>
+              </div>
+              <div id="briefSummary" class="brief-list"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-heading">
+                <h3>Safety Notes</h3>
+                <span>AI output boundaries</span>
+              </div>
+              <div id="briefSafety" class="notes-grid"></div>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Evidence Table</h3>
+                <span>Claims linked to computed metrics</span>
+              </div>
+              <div id="evidenceTable" class="evidence-list"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="methodology" class="tab-panel">
+          <div class="method-grid">
+            <section class="method-item">
+              <span>01</span>
+              <h3>Bounded Context</h3>
+              <p>Codex tasks are anchored to data contracts, metric definitions, validation checklists, and explicit file scopes.</p>
+            </section>
+            <section class="method-item">
+              <span>02</span>
+              <h3>Safe Data Outputs</h3>
+              <p>The dashboard consumes aggregate JSON only. Raw rows, user IDs, and session paths stay in local data layers.</p>
+            </section>
+            <section class="method-item">
+              <span>03</span>
+              <h3>Full-File Validation</h3>
+              <p>DuckDB scans raw monthly CSV files, records row counts, date ranges, event distributions, duplicates, and missingness.</p>
+            </section>
+            <section class="method-item">
+              <span>04</span>
+              <h3>Reusable Event Store</h3>
+              <p>Large CSV files are converted into compressed Parquet so repeated analytics and modeling work stay fast and reproducible.</p>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+{
+  "generated_at_utc": "2026-05-25T12:14:22.565923+00:00",
+  "source_files": [
+    "data/raw/2019-Nov.csv",
+    "data/raw/2019-Oct.csv"
+  ],
+  "date_range": {
+    "start": "2019-10-01",
+    "end": "2019-11-30"
+  },
+  "executive_summary": [
+    "The October-November event store is ready for dashboard analysis with validated schema, full-file row counts, and aggregate-only public outputs.",
+    "The event-based funnel shows 3.79% view-to-cart conversion and 1.59% view-to-purchase conversion.",
+    "Detected anomalies should be treated as investigation leads because the current method identifies movement, not root cause."
+  ],
+  "evidence_table": [
+    {
+      "claim": "The full scan covers 109,950,743 behavior events across October and November 2019.",
+      "evidence": "Sum of monthly row counts in event_store_metrics.json."
+    },
+    {
+      "claim": "The event funnel produced 1,659,788 purchase events from 104,335,509 view events.",
+      "evidence": "Dashboard funnel totals."
+    },
+    {
+      "claim": "The estimated purchase GMV is 505,152,392.77.",
+      "evidence": "Sum of positive purchase prices."
+    },
+    {
+      "claim": "The highest-GMV category is electronics.smartphone with 334,871,284.98 estimated GMV.",
+      "evidence": "Minimum-volume filtered category ranking."
+    },
+    {
+      "claim": "The largest rolling anomaly is a increase in Purchases on 2019-11-17.",
+      "evidence": "7-day rolling average anomaly detection output."
+    }
+  ],
+  "recommended_followups": [
+    "Add category-level contribution analysis for the largest anomaly dates.",
+    "Compare weekday and weekend behavior before interpreting daily spikes.",
+    "Measure duplicate impact before deciding whether to deduplicate dashboard metrics.",
+    "Extend the brief with model-generated hypotheses only after structured decomposition is available."
+  ],
+  "safety_notes": [
+    "The brief is generated from aggregate metrics only.",
+    "No user_id or user_session values are included.",
+    "Causal claims are intentionally avoided until decomposition evidence exists."
+  ]
+}

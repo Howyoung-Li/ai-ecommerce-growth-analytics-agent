@@ -1,0 +1,335 @@
+{
+  "generated_at_utc": "2026-05-25T12:14:22.565010+00:00",
+  "source_files": [
+    "data/raw/2019-Nov.csv",
+    "data/raw/2019-Oct.csv"
+  ],
+  "analyses": [
+    {
+      "anomaly": {
+        "date": "2019-11-17",
+        "metric": "purchases",
+        "metric_label": "Purchases",
+        "observed": 185195.0,
+        "baseline_7d_avg": 26207.571429,
+        "pct_change": 6.066469,
+        "direction": "increase",
+        "confidence": "medium",
+        "quality_flag": null
+      },
+      "dimension": "category_key",
+      "method": "Observed anomaly date category value minus previous 7-day category average.",
+      "contributors": [
+        {
+          "category_key": "electronics.smartphone",
+          "observed": 63085,
+          "baseline_7d_avg": 11096.714285714286,
+          "delta": 51988.28571428571
+        },
+        {
+          "category_key": "electronics.audio.headphone",
+          "observed": 8680,
+          "baseline_7d_avg": 1137.7142857142858,
+          "delta": 7542.285714285714
+        },
+        {
+          "category_key": "electronics.video.tv",
+          "observed": 7711,
+          "baseline_7d_avg": 926.2857142857143,
+          "delta": 6784.714285714285
+        },
+        {
+          "category_key": "appliances.environment.vacuum",
+          "observed": 6271,
+          "baseline_7d_avg": 522.2857142857143,
+          "delta": 5748.714285714285
+        },
+        {
+          "category_key": "2053013553559896355",
+          "observed": 7201,
+          "baseline_7d_avg": 1714.5714285714287,
+          "delta": 5486.428571428572
+        },
+        {
+          "category_key": "electronics.clocks",
+          "observed": 5847,
+          "baseline_7d_avg": 656.2857142857143,
+          "delta": 5190.714285714285
+        },
+        {
+          "category_key": "appliances.kitchen.washer",
+          "observed": 5263,
+          "baseline_7d_avg": 622.4285714285714,
+          "delta": 4640.571428571428
+        },
+        {
+          "category_key": "computers.notebook",
+          "observed": 4299,
+          "baseline_7d_avg": 558.0,
+          "delta": 3741.0
+        },
+        {
+          "category_key": "appliances.kitchen.refrigerators",
+          "observed": 4106,
+          "baseline_7d_avg": 411.57142857142856,
+          "delta": 3694.4285714285716
+        },
+        {
+          "category_key": "2053013553853497655",
+          "observed": 2776,
+          "baseline_7d_avg": 295.7142857142857,
+          "delta": 2480.285714285714
+        },
+        {
+          "category_key": "2053013563651392361",
+          "observed": 2822,
+          "baseline_7d_avg": 398.7142857142857,
+          "delta": 2423.285714285714
+        },
+        {
+          "category_key": "2053013563173241677",
+          "observed": 2376,
+          "baseline_7d_avg": 247.28571428571428,
+          "delta": 2128.714285714286
+        },
+        {
+          "category_key": "2053013563970159485",
+          "observed": 2076,
+          "baseline_7d_avg": 205.42857142857142,
+          "delta": 1870.5714285714287
+        },
+        {
+          "category_key": "apparel.shoes",
+          "observed": 2189,
+          "baseline_7d_avg": 318.42857142857144,
+          "delta": 1870.5714285714284
+        },
+        {
+          "category_key": "2053013556168753601",
+          "observed": 1519,
+          "baseline_7d_avg": 161.57142857142858,
+          "delta": 1357.4285714285713
+        }
+      ]
+    },
+    {
+      "anomaly": {
+        "date": "2019-11-17",
+        "metric": "estimated_gmv",
+        "metric_label": "Estimated GMV",
+        "observed": 57774481.92,
+        "baseline_7d_avg": 8268079.314286,
+        "pct_change": 5.987655,
+        "direction": "increase",
+        "confidence": "medium",
+        "quality_flag": null
+      },
+      "dimension": "category_key",
+      "method": "Observed anomaly date category value minus previous 7-day category average.",
+      "contributors": [
+        {
+          "category_key": "electronics.smartphone",
+          "observed": 31653292.87999998,
+          "baseline_7d_avg": 5341172.339999967,
+          "delta": 26312120.540000014
+        },
+        {
+          "category_key": "electronics.video.tv",
+          "observed": 3444193.8000000035,
+          "baseline_7d_avg": 383614.0771428574,
+          "delta": 3060579.722857146
+        },
+        {
+          "category_key": "computers.notebook",
+          "observed": 2667350.490000005,
+          "baseline_7d_avg": 328829.33857142867,
+          "delta": 2338521.151428576
+        },
+        {
+          "category_key": "electronics.clocks",
+          "observed": 1750421.289999994,
+          "baseline_7d_avg": 191640.25142857138,
+          "delta": 1558781.0385714227
+        },
+        {
+          "category_key": "appliances.kitchen.washer",
+          "observed": 1676090.7199999974,
+          "baseline_7d_avg": 182953.34571428588,
+          "delta": 1493137.3742857114
+        },
+        {
+          "category_key": "appliances.kitchen.refrigerators",
+          "observed": 1587512.7800000012,
+          "baseline_7d_avg": 150150.1271428571,
+          "delta": 1437362.6528571441
+        },
+        {
+          "category_key": "electronics.audio.headphone",
+          "observed": 1377699.480000001,
+          "baseline_7d_avg": 163246.31857142915,
+          "delta": 1214453.1614285717
+        },
+        {
+          "category_key": "appliances.environment.vacuum",
+          "observed": 1090874.579999999,
+          "baseline_7d_avg": 77324.18714285722,
+          "delta": 1013550.3928571417
+        },
+        {
+          "category_key": "2053013563651392361",
+          "observed": 683024.72,
+          "baseline_7d_avg": 89038.05857142856,
+          "delta": 593986.6614285714
+        },
+        {
+          "category_key": "2053013563970159485",
+          "observed": 583221.3199999996,
+          "baseline_7d_avg": 55419.072857142855,
+          "delta": 527802.2471428567
+        },
+        {
+          "category_key": "2053013561218695907",
+          "observed": 504359.96000000165,
+          "baseline_7d_avg": 67456.81999999996,
+          "delta": 436903.1400000017
+        },
+        {
+          "category_key": "2053013557024391671",
+          "observed": 483296.66999999946,
+          "baseline_7d_avg": 57886.21285714286,
+          "delta": 425410.4571428566
+        },
+        {
+          "category_key": "electronics.tablet",
+          "observed": 428567.76000000024,
+          "baseline_7d_avg": 42765.107142857145,
+          "delta": 385802.6528571431
+        },
+        {
+          "category_key": "2053013553559896355",
+          "observed": 460058.42000000214,
+          "baseline_7d_avg": 103992.7257142857,
+          "delta": 356065.69428571645
+        },
+        {
+          "category_key": "computers.desktop",
+          "observed": 401931.9899999997,
+          "baseline_7d_avg": 51334.83142857143,
+          "delta": 350597.15857142827
+        }
+      ]
+    },
+    {
+      "anomaly": {
+        "date": "2019-11-16",
+        "metric": "estimated_gmv",
+        "metric_label": "Estimated GMV",
+        "observed": 23442969.87,
+        "baseline_7d_avg": 5868627.09,
+        "pct_change": 2.994626,
+        "direction": "increase",
+        "confidence": "medium",
+        "quality_flag": null
+      },
+      "dimension": "category_key",
+      "method": "Observed anomaly date category value minus previous 7-day category average.",
+      "contributors": [
+        {
+          "category_key": "electronics.smartphone",
+          "observed": 13935291.899999753,
+          "baseline_7d_avg": 3984571.5742857163,
+          "delta": 9950720.325714037
+        },
+        {
+          "category_key": "electronics.video.tv",
+          "observed": 1294060.9600000018,
+          "baseline_7d_avg": 244989.87285714294,
+          "delta": 1049071.087142859
+        },
+        {
+          "category_key": "computers.notebook",
+          "observed": 1034707.9200000006,
+          "baseline_7d_avg": 220205.06571428565,
+          "delta": 814502.8542857149
+        },
+        {
+          "category_key": "electronics.clocks",
+          "observed": 667683.8899999997,
+          "baseline_7d_avg": 115517.73428571431,
+          "delta": 552166.1557142853
+        },
+        {
+          "category_key": "appliances.kitchen.washer",
+          "observed": 614739.8900000008,
+          "baseline_7d_avg": 115482.94571428579,
+          "delta": 499256.94428571506
+        },
+        {
+          "category_key": "appliances.kitchen.refrigerators",
+          "observed": 570925.8999999998,
+          "baseline_7d_avg": 82129.90857142858,
+          "delta": 488795.99142857123
+        },
+        {
+          "category_key": "electronics.audio.headphone",
+          "observed": 568917.4600000032,
+          "baseline_7d_avg": 96931.21000000008,
+          "delta": 471986.25000000314
+        },
+        {
+          "category_key": "appliances.environment.vacuum",
+          "observed": 314917.5300000003,
+          "baseline_7d_avg": 38693.72142857141,
+          "delta": 276223.80857142893
+        },
+        {
+          "category_key": "2053013563970159485",
+          "observed": 226433.53000000003,
+          "baseline_7d_avg": 27433.641428571427,
+          "delta": 198999.8885714286
+        },
+        {
+          "category_key": "2053013561218695907",
+          "observed": 212894.74999999985,
+          "baseline_7d_avg": 43115.33142857142,
+          "delta": 169779.41857142842
+        },
+        {
+          "category_key": "2053013557024391671",
+          "observed": 197312.29,
+          "baseline_7d_avg": 34299.48428571429,
+          "delta": 163012.80571428573
+        },
+        {
+          "category_key": "2053013563651392361",
+          "observed": 224341.29000000004,
+          "baseline_7d_avg": 67545.13999999998,
+          "delta": 156796.15000000005
+        },
+        {
+          "category_key": "computers.desktop",
+          "observed": 169709.22,
+          "baseline_7d_avg": 33036.19714285714,
+          "delta": 136673.02285714285
+        },
+        {
+          "category_key": "electronics.tablet",
+          "observed": 131317.42000000007,
+          "baseline_7d_avg": 29171.70714285714,
+          "delta": 102145.71285714293
+        },
+        {
+          "category_key": "furniture.living_room.sofa",
+          "observed": 114838.85000000002,
+          "baseline_7d_avg": 13358.645714285713,
+          "delta": 101480.20428571431
+        }
+      ]
+    }
+  ],
+  "caveats": [
+    "Contribution is decomposition, not causal attribution.",
+    "Category keys fall back to category_id when category_code is missing.",
+    "View-to-purchase rate anomalies are excluded until numerator and denominator decomposition is added."
+  ]
+}

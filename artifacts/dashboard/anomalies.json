@@ -1,0 +1,240 @@
+{
+  "generated_at_utc": "2026-05-25T12:13:22.820368+00:00",
+  "source_files": [
+    "data/raw/2019-Nov.csv",
+    "data/raw/2019-Oct.csv"
+  ],
+  "method": "7-day rolling average; flags absolute percentage change >= 25%.",
+  "date_range": {
+    "start": "2019-10-01",
+    "end": "2019-11-30"
+  },
+  "anomalies": [
+    {
+      "date": "2019-11-17",
+      "metric": "purchases",
+      "metric_label": "Purchases",
+      "observed": 185195.0,
+      "baseline_7d_avg": 26207.571429,
+      "pct_change": 6.066469,
+      "direction": "increase",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-17",
+      "metric": "estimated_gmv",
+      "metric_label": "Estimated GMV",
+      "observed": 57774481.92,
+      "baseline_7d_avg": 8268079.314286,
+      "pct_change": 5.987655,
+      "direction": "increase",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-16",
+      "metric": "estimated_gmv",
+      "metric_label": "Estimated GMV",
+      "observed": 23442969.87,
+      "baseline_7d_avg": 5868627.09,
+      "pct_change": 2.994626,
+      "direction": "increase",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-16",
+      "metric": "purchases",
+      "metric_label": "Purchases",
+      "observed": 68247.0,
+      "baseline_7d_avg": 19710.571429,
+      "pct_change": 2.462457,
+      "direction": "increase",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-17",
+      "metric": "view_to_purchase_rate",
+      "metric_label": "View-to-purchase rate",
+      "observed": 0.032023,
+      "baseline_7d_avg": 0.009738,
+      "pct_change": 2.288409,
+      "direction": "increase",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-15",
+      "metric": "total_events",
+      "metric_label": "Total events",
+      "observed": 6220416.0,
+      "baseline_7d_avg": 2114390.428571,
+      "pct_change": 1.941943,
+      "direction": "increase",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-16",
+      "metric": "total_events",
+      "metric_label": "Total events",
+      "observed": 6502957.0,
+      "baseline_7d_avg": 2732106.714286,
+      "pct_change": 1.380199,
+      "direction": "increase",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-15",
+      "metric": "estimated_gmv",
+      "metric_label": "Estimated GMV",
+      "observed": 0.0,
+      "baseline_7d_avg": 6974632.745714,
+      "pct_change": -1.0,
+      "direction": "decrease",
+      "confidence": "data_quality",
+      "quality_flag": "purchase_events_missing_while_views_and_carts_present"
+    },
+    {
+      "date": "2019-11-15",
+      "metric": "purchases",
+      "metric_label": "Purchases",
+      "observed": 0.0,
+      "baseline_7d_avg": 23384.0,
+      "pct_change": -1.0,
+      "direction": "decrease",
+      "confidence": "data_quality",
+      "quality_flag": "purchase_events_missing_while_views_and_carts_present"
+    },
+    {
+      "date": "2019-11-15",
+      "metric": "view_to_purchase_rate",
+      "metric_label": "View-to-purchase rate",
+      "observed": 0.0,
+      "baseline_7d_avg": 0.011991,
+      "pct_change": -1.0,
+      "direction": "decrease",
+      "confidence": "data_quality",
+      "quality_flag": "purchase_events_missing_while_views_and_carts_present"
+    },
+    {
+      "date": "2019-11-17",
+      "metric": "total_events",
+      "metric_label": "Total events",
+      "observed": 6395377.0,
+      "baseline_7d_avg": 3392828.285714,
+      "pct_change": 0.884969,
+      "direction": "increase",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-23",
+      "metric": "estimated_gmv",
+      "metric_label": "Estimated GMV",
+      "observed": 6339110.07,
+      "baseline_7d_avg": 16830004.902857,
+      "pct_change": -0.623345,
+      "direction": "decrease",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-23",
+      "metric": "purchases",
+      "metric_label": "Purchases",
+      "observed": 22243.0,
+      "baseline_7d_avg": 54478.0,
+      "pct_change": -0.591707,
+      "direction": "decrease",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-14",
+      "metric": "total_events",
+      "metric_label": "Total events",
+      "observed": 3069726.0,
+      "baseline_7d_avg": 1932548.571429,
+      "pct_change": 0.588434,
+      "direction": "increase",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-22",
+      "metric": "total_events",
+      "metric_label": "Total events",
+      "observed": 1568243.0,
+      "baseline_7d_avg": 3749460.714286,
+      "pct_change": -0.581742,
+      "direction": "decrease",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-21",
+      "metric": "total_events",
+      "metric_label": "Total events",
+      "observed": 1677336.0,
+      "baseline_7d_avg": 3948373.571429,
+      "pct_change": -0.575183,
+      "direction": "decrease",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-20",
+      "metric": "total_events",
+      "metric_label": "Total events",
+      "observed": 1700086.0,
+      "baseline_7d_avg": 3993956.285714,
+      "pct_change": -0.574335,
+      "direction": "decrease",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-19",
+      "metric": "total_events",
+      "metric_label": "Total events",
+      "observed": 1728541.0,
+      "baseline_7d_avg": 4030960.285714,
+      "pct_change": -0.571184,
+      "direction": "decrease",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-21",
+      "metric": "estimated_gmv",
+      "metric_label": "Estimated GMV",
+      "observed": 6970110.37,
+      "baseline_7d_avg": 15828428.978571,
+      "pct_change": -0.559646,
+      "direction": "decrease",
+      "confidence": "medium",
+      "quality_flag": null
+    },
+    {
+      "date": "2019-11-22",
+      "metric": "estimated_gmv",
+      "metric_label": "Estimated GMV",
+      "observed": 6990846.23,
+      "baseline_7d_avg": 15831312.584286,
+      "pct_change": -0.558417,
+      "direction": "decrease",
+      "confidence": "medium",
+      "quality_flag": null
+    }
+  ],
+  "notes": [
+    "Anomalies are statistical flags, not causal explanations.",
+    "The first seven days are used only to establish rolling baselines.",
+    "Low-volume or calendar-driven changes should be reviewed before business action.",
+    "Zero purchase or GMV days with normal view/cart activity are flagged as possible data quality issues."
+  ]
+}

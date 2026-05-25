@@ -1,0 +1,26 @@
+{
+  "generated_at_utc": "2026-05-25T12:13:35.406410+00:00",
+  "source_files": [
+    "data/raw/2019-Nov.csv",
+    "data/raw/2019-Oct.csv"
+  ],
+  "method": "Observed month-over-month retention using user_id in October and November 2019.",
+  "summary": {
+    "oct_active_users": 3022290,
+    "nov_active_users": 3696117,
+    "oct_active_retained_in_nov": 1401758,
+    "nov_observed_new_users": 2294359,
+    "oct_purchase_users": 347118,
+    "nov_purchase_users": 441638,
+    "oct_purchasers_active_in_nov": 213810,
+    "oct_purchasers_purchased_in_nov": 91286,
+    "active_retention_rate": 0.463807,
+    "purchase_user_repeat_rate": 0.262983,
+    "purchaser_reactivation_rate": 0.615958
+  },
+  "caveats": [
+    "This is observed retention, not true lifecycle cohort retention, because the dataset has no registration date.",
+    "November users absent in October are observed-new-to-dataset users, not guaranteed new customers.",
+    "Retention is measured across two downloaded months only."
+  ]
+}

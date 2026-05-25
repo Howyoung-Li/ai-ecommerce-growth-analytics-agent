@@ -1,0 +1,39 @@
+project:
+  name: ai-ecommerce-growth-analytics-agent
+  dataset_ref: mkechinov/ecommerce-behavior-data-from-multi-category-store
+  timezone: UTC
+
+paths:
+  raw_data_dir: data/raw
+  interim_data_dir: data/interim
+  processed_data_dir: data/processed
+  metrics_dir: artifacts/metrics
+  reports_dir: artifacts/reports
+  dashboard_assets_dir: artifacts/dashboard
+
+data_contract:
+  expected_columns:
+    - event_time
+    - event_type
+    - product_id
+    - category_id
+    - category_code
+    - brand
+    - price
+    - user_id
+    - user_session
+  expected_event_types:
+    - view
+    - cart
+    - remove_from_cart
+    - purchase
+
+safety:
+  raw_data_committed: false
+  publish_event_level_data: false
+  max_sample_rows_committed: 1000
+  allowed_generated_frontend_formats:
+    - json
+    - png
+    - svg
+

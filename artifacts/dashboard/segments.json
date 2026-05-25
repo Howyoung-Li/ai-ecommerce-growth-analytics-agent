@@ -1,0 +1,460 @@
+{
+  "generated_at_utc": "2026-05-25T12:13:22.819975+00:00",
+  "source_files": [
+    "data/raw/2019-Nov.csv",
+    "data/raw/2019-Oct.csv"
+  ],
+  "minimum_volume_rule": "Category rows require at least 100 events before ranking.",
+  "top_categories": [
+    {
+      "category_key": "electronics.smartphone",
+      "total_events": 27882231,
+      "views": 25451835,
+      "carts": 1709731,
+      "purchases": 720665,
+      "estimated_gmv": 334871284.98,
+      "conversion_proxy": 0.028315
+    },
+    {
+      "category_key": "electronics.video.tv",
+      "total_events": 3321796,
+      "views": 3127266,
+      "carts": 142691,
+      "purchases": 51839,
+      "estimated_gmv": 20880559.02,
+      "conversion_proxy": 0.016576
+    },
+    {
+      "category_key": "computers.notebook",
+      "total_events": 3318177,
+      "views": 3209430,
+      "carts": 74724,
+      "purchases": 34023,
+      "estimated_gmv": 19658316.96,
+      "conversion_proxy": 0.010601
+    },
+    {
+      "category_key": "electronics.clocks",
+      "total_events": 3397999,
+      "views": 3267223,
+      "carts": 89633,
+      "purchases": 41143,
+      "estimated_gmv": 11371042.72,
+      "conversion_proxy": 0.012593
+    },
+    {
+      "category_key": "appliances.kitchen.washer",
+      "total_events": 2273270,
+      "views": 2145086,
+      "carts": 92264,
+      "purchases": 35920,
+      "estimated_gmv": 10460552.92,
+      "conversion_proxy": 0.016745
+    },
+    {
+      "category_key": "electronics.audio.headphone",
+      "total_events": 2917065,
+      "views": 2663452,
+      "carts": 182276,
+      "purchases": 71337,
+      "estimated_gmv": 9208629.48,
+      "conversion_proxy": 0.026784
+    },
+    {
+      "category_key": "appliances.kitchen.refrigerators",
+      "total_events": 2314917,
+      "views": 2225429,
+      "carts": 65228,
+      "purchases": 24260,
+      "estimated_gmv": 8552734.31,
+      "conversion_proxy": 0.010901
+    },
+    {
+      "category_key": "2053013553559896355",
+      "total_events": 5166320,
+      "views": 4776821,
+      "carts": 277667,
+      "purchases": 111832,
+      "estimated_gmv": 6956439.38,
+      "conversion_proxy": 0.023411
+    },
+    {
+      "category_key": "2053013563651392361",
+      "total_events": 2235234,
+      "views": 2171796,
+      "carts": 38832,
+      "purchases": 24606,
+      "estimated_gmv": 5279694.42,
+      "conversion_proxy": 0.01133
+    },
+    {
+      "category_key": "appliances.environment.vacuum",
+      "total_events": 2329728,
+      "views": 2217058,
+      "carts": 82099,
+      "purchases": 30571,
+      "estimated_gmv": 4478737.03,
+      "conversion_proxy": 0.013789
+    },
+    {
+      "category_key": "2053013563584283495",
+      "total_events": 743862,
+      "views": 714516,
+      "carts": 17379,
+      "purchases": 11967,
+      "estimated_gmv": 4345308.6,
+      "conversion_proxy": 0.016748
+    },
+    {
+      "category_key": "2053013561218695907",
+      "total_events": 493558,
+      "views": 459857,
+      "carts": 24105,
+      "purchases": 9596,
+      "estimated_gmv": 3832309.79,
+      "conversion_proxy": 0.020867
+    },
+    {
+      "category_key": "electronics.tablet",
+      "total_events": 809232,
+      "views": 766065,
+      "carts": 31426,
+      "purchases": 11741,
+      "estimated_gmv": 3131226.79,
+      "conversion_proxy": 0.015326
+    },
+    {
+      "category_key": "2053013557024391671",
+      "total_events": 1141194,
+      "views": 1124000,
+      "carts": 11171,
+      "purchases": 6023,
+      "estimated_gmv": 2908321.01,
+      "conversion_proxy": 0.005359
+    },
+    {
+      "category_key": "2053013563970159485",
+      "total_events": 1249476,
+      "views": 1207169,
+      "carts": 31066,
+      "purchases": 11241,
+      "estimated_gmv": 2817119.73,
+      "conversion_proxy": 0.009312
+    },
+    {
+      "category_key": "2053013563693335403",
+      "total_events": 1395595,
+      "views": 1354197,
+      "carts": 25461,
+      "purchases": 15937,
+      "estimated_gmv": 2676644.11,
+      "conversion_proxy": 0.011769
+    },
+    {
+      "category_key": "computers.desktop",
+      "total_events": 1114744,
+      "views": 1091654,
+      "carts": 16077,
+      "purchases": 7013,
+      "estimated_gmv": 2673459.68,
+      "conversion_proxy": 0.006424
+    },
+    {
+      "category_key": "2053013552259662037",
+      "total_events": 302746,
+      "views": 289848,
+      "carts": 8933,
+      "purchases": 3965,
+      "estimated_gmv": 2075864.2,
+      "conversion_proxy": 0.01368
+    },
+    {
+      "category_key": "2053013560555995845",
+      "total_events": 194112,
+      "views": 187258,
+      "carts": 4692,
+      "purchases": 2162,
+      "estimated_gmv": 1716456.57,
+      "conversion_proxy": 0.011546
+    },
+    {
+      "category_key": "furniture.living_room.sofa",
+      "total_events": 642066,
+      "views": 632899,
+      "carts": 6521,
+      "purchases": 2646,
+      "estimated_gmv": 1434302.02,
+      "conversion_proxy": 0.004181
+    },
+    {
+      "category_key": "2053013556168753601",
+      "total_events": 1390913,
+      "views": 1355446,
+      "carts": 23024,
+      "purchases": 12443,
+      "estimated_gmv": 1374824.77,
+      "conversion_proxy": 0.00918
+    },
+    {
+      "category_key": "2053013553853497655",
+      "total_events": 1151854,
+      "views": 1100973,
+      "carts": 34175,
+      "purchases": 16706,
+      "estimated_gmv": 1343700.38,
+      "conversion_proxy": 0.015174
+    },
+    {
+      "category_key": "apparel.shoes",
+      "total_events": 2650791,
+      "views": 2596322,
+      "carts": 40074,
+      "purchases": 14395,
+      "estimated_gmv": 1263447.26,
+      "conversion_proxy": 0.005544
+    },
+    {
+      "category_key": "furniture.living_room.cabinet",
+      "total_events": 853052,
+      "views": 839506,
+      "carts": 9024,
+      "purchases": 4522,
+      "estimated_gmv": 1102203.77,
+      "conversion_proxy": 0.005387
+    },
+    {
+      "category_key": "computers.peripherals.printer",
+      "total_events": 373520,
+      "views": 354741,
+      "carts": 13585,
+      "purchases": 5194,
+      "estimated_gmv": 1041815.55,
+      "conversion_proxy": 0.014642
+    },
+    {
+      "category_key": "appliances.sewing_machine",
+      "total_events": 432871,
+      "views": 414156,
+      "carts": 13867,
+      "purchases": 4848,
+      "estimated_gmv": 1013718.13,
+      "conversion_proxy": 0.011706
+    },
+    {
+      "category_key": "auto.accessories.player",
+      "total_events": 943306,
+      "views": 920930,
+      "carts": 13936,
+      "purchases": 8440,
+      "estimated_gmv": 1010449.43,
+      "conversion_proxy": 0.009165
+    },
+    {
+      "category_key": "furniture.bedroom.bed",
+      "total_events": 891126,
+      "views": 874801,
+      "carts": 11202,
+      "purchases": 5123,
+      "estimated_gmv": 938268.93,
+      "conversion_proxy": 0.005856
+    },
+    {
+      "category_key": "2053013553526341921",
+      "total_events": 518734,
+      "views": 504489,
+      "carts": 10668,
+      "purchases": 3577,
+      "estimated_gmv": 912817.71,
+      "conversion_proxy": 0.00709
+    },
+    {
+      "category_key": "kids.carriage",
+      "total_events": 567718,
+      "views": 553300,
+      "carts": 9463,
+      "purchases": 4955,
+      "estimated_gmv": 845653.47,
+      "conversion_proxy": 0.008955
+    },
+    {
+      "category_key": "appliances.kitchen.oven",
+      "total_events": 574375,
+      "views": 553447,
+      "carts": 14859,
+      "purchases": 6069,
+      "estimated_gmv": 844209.01,
+      "conversion_proxy": 0.010966
+    },
+    {
+      "category_key": "2053013563173241677",
+      "total_events": 907360,
+      "views": 854597,
+      "carts": 36427,
+      "purchases": 16336,
+      "estimated_gmv": 797028.7,
+      "conversion_proxy": 0.019115
+    },
+    {
+      "category_key": "auto.accessories.alarm",
+      "total_events": 492790,
+      "views": 470962,
+      "carts": 16129,
+      "purchases": 5699,
+      "estimated_gmv": 796255.42,
+      "conversion_proxy": 0.012101
+    },
+    {
+      "category_key": "appliances.kitchen.microwave",
+      "total_events": 479650,
+      "views": 450140,
+      "carts": 20655,
+      "purchases": 8855,
+      "estimated_gmv": 735582.96,
+      "conversion_proxy": 0.019672
+    },
+    {
+      "category_key": "appliances.kitchen.dishwasher",
+      "total_events": 244662,
+      "views": 238132,
+      "carts": 4871,
+      "purchases": 1659,
+      "estimated_gmv": 671282.2,
+      "conversion_proxy": 0.006967
+    },
+    {
+      "category_key": "2053013563550729061",
+      "total_events": 393632,
+      "views": 383201,
+      "carts": 6416,
+      "purchases": 4015,
+      "estimated_gmv": 669281.58,
+      "conversion_proxy": 0.010478
+    },
+    {
+      "category_key": "2053013564641248165",
+      "total_events": 169057,
+      "views": 164676,
+      "carts": 3095,
+      "purchases": 1286,
+      "estimated_gmv": 646827.26,
+      "conversion_proxy": 0.007809
+    },
+    {
+      "category_key": "appliances.environment.water_heater",
+      "total_events": 354845,
+      "views": 332859,
+      "carts": 15830,
+      "purchases": 6156,
+      "estimated_gmv": 646463.75,
+      "conversion_proxy": 0.018494
+    },
+    {
+      "category_key": "electronics.audio.subwoofer",
+      "total_events": 632802,
+      "views": 615955,
+      "carts": 10369,
+      "purchases": 6478,
+      "estimated_gmv": 607216.54,
+      "conversion_proxy": 0.010517
+    },
+    {
+      "category_key": "computers.peripherals.monitor",
+      "total_events": 317248,
+      "views": 307596,
+      "carts": 7004,
+      "purchases": 2648,
+      "estimated_gmv": 595000.47,
+      "conversion_proxy": 0.008609
+    },
+    {
+      "category_key": "2053013554524586339",
+      "total_events": 218156,
+      "views": 209906,
+      "carts": 5610,
+      "purchases": 2640,
+      "estimated_gmv": 589678.61,
+      "conversion_proxy": 0.012577
+    },
+    {
+      "category_key": "computers.components.videocards",
+      "total_events": 235325,
+      "views": 228385,
+      "carts": 4975,
+      "purchases": 1965,
+      "estimated_gmv": 582434.02,
+      "conversion_proxy": 0.008604
+    },
+    {
+      "category_key": "appliances.environment.air_conditioner",
+      "total_events": 140952,
+      "views": 136355,
+      "carts": 3400,
+      "purchases": 1197,
+      "estimated_gmv": 576788.45,
+      "conversion_proxy": 0.008779
+    },
+    {
+      "category_key": "appliances.iron",
+      "total_events": 462925,
+      "views": 436219,
+      "carts": 18403,
+      "purchases": 8303,
+      "estimated_gmv": 570841.85,
+      "conversion_proxy": 0.019034
+    },
+    {
+      "category_key": "2053013553484398879",
+      "total_events": 361106,
+      "views": 339853,
+      "carts": 13932,
+      "purchases": 7321,
+      "estimated_gmv": 550336.12,
+      "conversion_proxy": 0.021542
+    },
+    {
+      "category_key": "auto.accessories.videoregister",
+      "total_events": 503435,
+      "views": 486890,
+      "carts": 11857,
+      "purchases": 4688,
+      "estimated_gmv": 548086.35,
+      "conversion_proxy": 0.009628
+    },
+    {
+      "category_key": "construction.tools.saw",
+      "total_events": 338676,
+      "views": 324999,
+      "carts": 10047,
+      "purchases": 3630,
+      "estimated_gmv": 546105.0,
+      "conversion_proxy": 0.011169
+    },
+    {
+      "category_key": "2053013553375346967",
+      "total_events": 675173,
+      "views": 610444,
+      "carts": 47899,
+      "purchases": 16830,
+      "estimated_gmv": 522051.2,
+      "conversion_proxy": 0.02757
+    },
+    {
+      "category_key": "2053013559733912211",
+      "total_events": 494548,
+      "views": 487967,
+      "carts": 4466,
+      "purchases": 2115,
+      "estimated_gmv": 520398.6,
+      "conversion_proxy": 0.004334
+    },
+    {
+      "category_key": "appliances.kitchen.hob",
+      "total_events": 293177,
+      "views": 283884,
+      "carts": 6941,
+      "purchases": 2352,
+      "estimated_gmv": 518836.74,
+      "conversion_proxy": 0.008285
+    }
+  ]
+}

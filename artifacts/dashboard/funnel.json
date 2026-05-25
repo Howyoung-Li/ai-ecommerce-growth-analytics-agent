@@ -1,0 +1,40 @@
+{
+  "generated_at_utc": "2026-05-25T12:13:22.819969+00:00",
+  "source_files": [
+    "data/raw/2019-Nov.csv",
+    "data/raw/2019-Oct.csv"
+  ],
+  "date_range": {
+    "start": "2019-10-01",
+    "end": "2019-11-30"
+  },
+  "event_funnel": [
+    {
+      "stage": "view",
+      "count": 104335509,
+      "rate_from_previous": 1.0
+    },
+    {
+      "stage": "cart",
+      "count": 3955446,
+      "rate_from_previous": 0.037911
+    },
+    {
+      "stage": "purchase",
+      "count": 1659788,
+      "rate_from_previous": 0.419621
+    }
+  ],
+  "rates": {
+    "view_to_cart_rate": 0.037911,
+    "cart_to_purchase_rate": 0.419621,
+    "view_to_purchase_rate": 0.015908
+  },
+  "remove_from_cart_events": 0,
+  "estimated_gmv": 505152392.77,
+  "methodology_notes": [
+    "This is an event-based funnel, not a strict user journey reconstruction.",
+    "Rates include denominators in the JSON payload.",
+    "The downloaded October and November files contain zero remove_from_cart events in the full scan."
+  ]
+}

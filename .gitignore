@@ -1,0 +1,52 @@
+# Credentials and local secrets
+.env
+.env.*
+kaggle.json
+access_token
+*.pem
+*.key
+
+# Raw and large data
+data/raw/*
+data/interim/*
+data/processed/*
+*.csv
+*.csv.gz
+*.parquet
+*.zip
+
+# Keep directory placeholders
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!sample_data/.gitkeep
+
+# Generated artifacts
+artifacts/*
+!artifacts/metrics/
+!artifacts/reports/
+!artifacts/dashboard/
+!artifacts/metrics/.gitkeep
+!artifacts/reports/.gitkeep
+!artifacts/dashboard/.gitkeep
+!artifacts/metrics/*.json
+!artifacts/dashboard/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+dashboard/dist/
+
+# OS and editors
+.DS_Store
+.idea/
+.vscode/
