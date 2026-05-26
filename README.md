@@ -29,6 +29,7 @@ E-commerce teams need to know whether traffic, conversion, and GMV changes are n
 - profiles raw event data
 - converts large CSV files into Parquet
 - computes funnel, retention, category, and anomaly metrics
+- builds aggregate user profile, lifecycle, and propensity proxy layers
 - distinguishes business anomalies from data quality anomalies
 - generates evidence-bound AI business briefs
 - publishes aggregate-only dashboard assets
@@ -56,6 +57,7 @@ Dashboard JSON assets:
 - `artifacts/dashboard/anomalies.json`
 - `artifacts/dashboard/ai_brief.json`
 - `artifacts/dashboard/retention.json`
+- `artifacts/dashboard/user_profile.json`
 - `artifacts/dashboard/attribution.json`
 - `artifacts/dashboard/anomaly_drivers.json`
 
@@ -76,6 +78,11 @@ Static dashboard:
 - View-to-purchase rate: 1.59%
 - Observed Oct-to-Nov active retention: 46.38%
 - Observed Oct purchaser repeat rate in Nov: 26.30%
+- Observed users: 5,316,649
+- Purchase users: 697,470
+- High-intent unconverted users: 390,855
+- Observed churn-risk pool: 1,620,532
+- Repeat purchasers: 91,286 users contributing 190,697,988.23 GMV
 
 The largest business spike appears on 2019-11-17. Decomposition shows it is driven heavily by smartphone purchases, especially Apple product IDs. Current aggregate price evidence does not support a simple broad-discount explanation; top Apple product IDs show sharp purchase, view, and cart deltas without broad average-price declines.
 
@@ -152,6 +159,12 @@ Generate anomaly driver diagnostics:
 python scripts/analyze_anomaly_drivers.py --anomaly-date 2019-11-17
 ```
 
+Generate the user profile and propensity layer:
+
+```bash
+python scripts/analyze_user_profile_layer.py
+```
+
 Run a full raw profile only when intentionally needed:
 
 ```bash
@@ -165,4 +178,3 @@ python scripts/profile_raw_data.py --full-scan
 - PyArrow
 - Static HTML/CSS/JavaScript
 - GitHub Pages-ready aggregate JSON assets
-

@@ -27,6 +27,7 @@ REQUIRED_FILES = [
     "artifacts/dashboard/anomalies.json",
     "artifacts/dashboard/ai_brief.json",
     "artifacts/dashboard/retention.json",
+    "artifacts/dashboard/user_profile.json",
     "artifacts/dashboard/attribution.json",
     "artifacts/dashboard/anomaly_drivers.json",
 ]
@@ -71,4 +72,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

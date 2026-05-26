@@ -249,6 +249,7 @@ table {
 .notes-grid,
 .anomaly-list,
 .driver-grid,
+.profile-grid,
 .brief-list,
 .evidence-list {
   display: grid;
@@ -261,6 +262,7 @@ table {
 .note-card,
 .anomaly-card,
 .driver-card,
+.profile-card,
 .brief-card,
 .evidence-card {
   border: 1px solid var(--line);
@@ -312,7 +314,12 @@ table {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
+.profile-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
 .driver-card strong,
+.profile-card strong,
 .rate-card strong {
   display: block;
   font-size: 24px;
@@ -321,10 +328,17 @@ table {
 
 .rate-card span,
 .driver-card span,
+.profile-card span,
+.profile-card small,
 .note-card,
 .brief-card,
 .funnel-step span {
   color: var(--muted);
+}
+
+.profile-card p {
+  margin: 10px 0;
+  line-height: 1.45;
 }
 
 .anomaly-card {
@@ -464,6 +478,7 @@ th {
   .method-grid,
   .rate-grid,
   .driver-grid,
+  .profile-grid,
   .anomaly-card {
     grid-template-columns: 1fr;
   }

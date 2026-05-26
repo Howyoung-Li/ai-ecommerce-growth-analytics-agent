@@ -24,6 +24,8 @@
 - [ ] Date ranges and refresh timestamps are shown.
 - [ ] Anomaly thresholds are documented.
 - [ ] Business explanations are backed by computed evidence.
+- [ ] User profile and propensity segments are labeled as rule-based proxies unless validated as supervised models.
+- [ ] Value and LTV language states whether it uses observed GMV, margin, or predicted future value.
 
 ## Modeling Validation
 
@@ -49,4 +51,3 @@
 - [ ] Unsupported causal claims are removed or labeled as hypotheses.
 - [ ] Output avoids sensitive identifiers.
 - [ ] Prompt and output boundaries are recorded when important.
-

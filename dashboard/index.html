@@ -17,6 +17,7 @@
           <button class="tab-button active" data-tab="overview" type="button">Overview</button>
           <button class="tab-button" data-tab="funnel" type="button">Funnel</button>
           <button class="tab-button" data-tab="retention" type="button">Retention</button>
+          <button class="tab-button" data-tab="profiles" type="button">Profiles</button>
           <button class="tab-button" data-tab="segments" type="button">Segments</button>
           <button class="tab-button" data-tab="anomalies" type="button">Anomalies</button>
           <button class="tab-button" data-tab="brief" type="button">AI Brief</button>
@@ -104,6 +105,61 @@
                 <span>Dataset caveats</span>
               </div>
               <div id="retentionCaveats" class="notes-grid"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="profiles" class="tab-panel">
+          <div id="profileGrid" class="kpi-grid"></div>
+          <div class="content-grid">
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Actionable User Segments</h3>
+                <span>Rule-based propensity proxies</span>
+              </div>
+              <div id="actionSegmentGrid" class="profile-grid"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-heading">
+                <h3>Lifecycle Layer</h3>
+                <span>Observed two-month window</span>
+              </div>
+              <div id="lifecycleList" class="rank-list"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-heading">
+                <h3>Value Tiers</h3>
+                <span>Buyer GMV quintiles</span>
+              </div>
+              <div id="valueTierList" class="rank-list"></div>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Category Affinity</h3>
+                <span>User-level engagement and purchase rate</span>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Category</th>
+                      <th>Engaged Users</th>
+                      <th>Purchase Users</th>
+                      <th>User Purchase Rate</th>
+                      <th>Purchases</th>
+                      <th>GMV</th>
+                    </tr>
+                  </thead>
+                  <tbody id="affinityTable"></tbody>
+                </table>
+              </div>
+            </section>
+            <section class="panel wide">
+              <div class="panel-heading">
+                <h3>Modeling Boundaries</h3>
+                <span>Safety and validity notes</span>
+              </div>
+              <div id="profileCaveats" class="notes-grid"></div>
             </section>
           </div>
         </section>

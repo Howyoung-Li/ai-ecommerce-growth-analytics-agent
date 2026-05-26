@@ -32,6 +32,8 @@ Top-level tabs:
 
 - Overview
 - Funnel
+- Retention
+- Profiles
 - Segments
 - Anomalies
 - AI Brief
@@ -98,7 +100,55 @@ Safety:
 - only aggregate counts and rates
 - exclude small denominator segments
 
-## Page 3: Segments
+## Page 3: Retention
+
+Goal:
+
+Show whether observed users return across the downloaded monthly window.
+
+Components:
+
+- month-over-month active retention
+- purchaser repeat rate
+- purchaser reactivation rate
+- observed-new user count
+- interpretation caveats
+
+Data source:
+
+- `artifacts/dashboard/retention.json`
+
+Safety:
+
+- observed-new means absent from the prior downloaded month, not confirmed new customer
+- no individual user paths are exported
+
+## Page 4: Profiles
+
+Goal:
+
+Translate event history into user understanding, segmentation, value identification, and propensity proxy actions for lifecycle operations.
+
+Components:
+
+- user profile KPI strip
+- lifecycle segments
+- actionable propensity proxy segments
+- buyer value tiers
+- category affinity table
+- modeling caveats
+
+Data source:
+
+- `artifacts/dashboard/user_profile.json`
+
+Safety:
+
+- publish aggregate segment metrics only
+- treat propensity labels as rule-based proxies until future-window labels and validation are defined
+- approximate LTV with observed GMV only when margin and longer purchase history are unavailable
+
+## Page 5: Segments
 
 Goal:
 
@@ -120,7 +170,7 @@ Safety:
 - brand/category rows must pass minimum volume thresholds
 - no user-level segment export
 
-## Page 4: Anomalies
+## Page 6: Anomalies
 
 Goal:
 
@@ -148,7 +198,7 @@ Safety:
 - explanations must separate facts from hypotheses
 - small-volume anomalies should be hidden or labeled low confidence
 
-## Page 5: AI Brief
+## Page 7: AI Brief
 
 Goal:
 
@@ -172,7 +222,7 @@ Safety:
 - no unsupported causal claims
 - include data coverage and generation timestamp
 
-## Page 6: Methodology
+## Page 8: Methodology
 
 Goal:
 
@@ -213,4 +263,3 @@ Safety:
 - No raw event-level data is included in frontend assets.
 - Desktop and mobile screenshots are verified.
 - README links to the live GitHub Pages deployment once available.
-

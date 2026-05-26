@@ -5,6 +5,7 @@ const paths = {
   anomalies: "../artifacts/dashboard/anomalies.json",
   brief: "../artifacts/dashboard/ai_brief.json",
   retention: "../artifacts/dashboard/retention.json",
+  userProfile: "../artifacts/dashboard/user_profile.json",
   attribution: "../artifacts/dashboard/attribution.json",
   drivers: "../artifacts/dashboard/anomaly_drivers.json",
 };
@@ -16,6 +17,7 @@ const state = {
   anomalies: null,
   brief: null,
   retention: null,
+  userProfile: null,
   attribution: null,
   drivers: null,
 };
@@ -51,13 +53,14 @@ async function loadJson(path) {
 }
 
 async function loadData() {
-  const [overview, funnel, segments, anomalies, brief, retention, attribution, drivers] = await Promise.all([
+  const [overview, funnel, segments, anomalies, brief, retention, userProfile, attribution, drivers] = await Promise.all([
     loadJson(paths.overview),
     loadJson(paths.funnel),
     loadJson(paths.segments),
     loadJson(paths.anomalies),
     loadJson(paths.brief),
     loadJson(paths.retention),
+    loadJson(paths.userProfile),
     loadJson(paths.attribution),
     loadJson(paths.drivers),
   ]);
@@ -67,6 +70,7 @@ async function loadData() {
   state.anomalies = anomalies;
   state.brief = brief;
   state.retention = retention;
+  state.userProfile = userProfile;
   state.attribution = attribution;
   state.drivers = drivers;
 }
@@ -245,6 +249,107 @@ function renderRetention() {
     .join("");
 
   document.getElementById("retentionCaveats").innerHTML = state.retention.caveats
+    .map((note) => `<article class="note-card">${note}</article>`)
+    .join("");
+}
+
+function formatLabel(value) {
+  return String(value)
+    .replaceAll("_", " ")
+    .replace(/\b\w/g, (char) => char.toUpperCase());
+}
+
+function renderUserProfiles() {
+  const summary = state.userProfile.summary;
+  const cards = [
+    ["Total Users", shortNumber(summary.total_users), `${summary.avg_active_days} active days on average`],
+    [
+      "Purchase Users",
+      shortNumber(summary.purchase_users),
+      `${formatPct(summary.purchase_users / summary.total_users)} of observed users`,
+    ],
+    ["Cart No Purchase", shortNumber(summary.cart_no_purchase_users), "High-intent unconverted pool"],
+    ["Churn Risk Pool", shortNumber(summary.churn_risk_observed_users), "Active in Oct but absent in Nov"],
+  ];
+  document.getElementById("profileGrid").innerHTML = cards
+    .map(
+      ([label, value, detail]) => `
+        <article class="kpi-card">
+          <span>${label}</span>
+          <strong>${value}</strong>
+          <small>${detail}</small>
+        </article>
+      `,
+    )
+    .join("");
+
+  document.getElementById("actionSegmentGrid").innerHTML = state.userProfile.recommended_actions
+    .filter((row) => row.segment !== "monitor")
+    .map(
+      (row) => `
+        <article class="profile-card">
+          <span>${formatLabel(row.segment)}</span>
+          <strong>${shortNumber(row.users)}</strong>
+          <p>${row.recommended_action}</p>
+          <small>${row.evidence}</small>
+        </article>
+      `,
+    )
+    .join("");
+
+  const lifecycle = state.userProfile.segments.lifecycle;
+  const maxLifecycleUsers = Math.max(...lifecycle.map((row) => row.users));
+  document.getElementById("lifecycleList").innerHTML = lifecycle
+    .map((row) => {
+      const pct = maxLifecycleUsers ? (row.users / maxLifecycleUsers) * 100 : 0;
+      return `
+        <article class="rank-row">
+          <div class="rank-topline">
+            <strong>${formatLabel(row.segment)}</strong>
+            <span>${shortNumber(row.users)}</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
+          <small>${shortNumber(row.purchases)} purchases · ${formatMoney.format(row.gmv)} GMV</small>
+        </article>
+      `;
+    })
+    .join("");
+
+  const tiers = state.userProfile.segments.value_tiers;
+  const maxTierGmv = Math.max(...tiers.map((row) => Number(row.gmv)));
+  document.getElementById("valueTierList").innerHTML = tiers
+    .map((row) => {
+      const pct = maxTierGmv ? (Number(row.gmv) / maxTierGmv) * 100 : 0;
+      return `
+        <article class="rank-row">
+          <div class="rank-topline">
+            <strong>${formatLabel(row.value_tier)}</strong>
+            <span>${formatMoney.format(row.gmv)}</span>
+          </div>
+          <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
+          <small>${formatMoney.format(row.avg_user_gmv)} avg user GMV · ${row.avg_active_days} avg active days</small>
+        </article>
+      `;
+    })
+    .join("");
+
+  document.getElementById("affinityTable").innerHTML = state.userProfile.segments.category_affinity
+    .slice(0, 15)
+    .map(
+      (row) => `
+        <tr>
+          <td>${row.category_key}</td>
+          <td>${formatNumber.format(row.engaged_users)}</td>
+          <td>${formatNumber.format(row.purchase_users)}</td>
+          <td>${formatPct(row.category_user_purchase_rate)}</td>
+          <td>${formatNumber.format(row.purchases)}</td>
+          <td>${formatMoney.format(row.gmv)}</td>
+        </tr>
+      `,
+    )
+    .join("");
+
+  document.getElementById("profileCaveats").innerHTML = state.userProfile.caveats
     .map((note) => `<article class="note-card">${note}</article>`)
     .join("");
 }
@@ -509,6 +614,7 @@ function activateTab(tabName) {
     overview: "Overview",
     funnel: "Funnel",
     retention: "Retention",
+    profiles: "User Profile & Propensity",
     segments: "Segments",
     anomalies: "Anomalies",
     brief: "AI Brief",
@@ -530,6 +636,7 @@ function render() {
   renderCategoryList();
   renderFunnel();
   renderRetention();
+  renderUserProfiles();
   renderSegmentsTable();
   renderAnomalies();
   renderBrief();

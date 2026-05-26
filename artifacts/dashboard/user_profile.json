@@ -1,0 +1,549 @@
+{
+  "generated_at_utc": "2026-05-26T15:24:58.334497+00:00",
+  "method": "Aggregate user profile and propensity layer from user-level behavior features.",
+  "summary": {
+    "total_users": 5316649,
+    "purchase_users": 697470,
+    "cart_no_purchase_users": 488221,
+    "retained_active_users": 1401758,
+    "churn_risk_observed_users": 1620532,
+    "observed_new_nov_users": 2294359,
+    "avg_active_days": 2.84,
+    "avg_events_per_user": 20.68,
+    "total_gmv": 505152392.77
+  },
+  "segments": {
+    "lifecycle": [
+      {
+        "segment": "observed_new_in_nov",
+        "users": 2294359,
+        "avg_active_days": 1.71,
+        "avg_events": 11.02,
+        "purchases": 368902,
+        "gmv": 108934274.52
+      },
+      {
+        "segment": "churn_risk_observed",
+        "users": 1620532,
+        "avg_active_days": 1.52,
+        "avg_events": 7.67,
+        "purchases": 243076,
+        "gmv": 78677407.39
+      },
+      {
+        "segment": "retained_active",
+        "users": 1401758,
+        "avg_active_days": 6.21,
+        "avg_events": 51.54,
+        "purchases": 1047810,
+        "gmv": 317540710.86
+      }
+    ],
+    "conversion_stage": [
+      {
+        "segment": "browser_only",
+        "users": 4130958,
+        "avg_active_days": 2.06,
+        "avg_events": 10.29,
+        "purchases": 0,
+        "gmv": 0.0
+      },
+      {
+        "segment": "buyer",
+        "users": 697470,
+        "avg_active_days": 5.97,
+        "avg_events": 63.65,
+        "purchases": 1659788,
+        "gmv": 505152392.77
+      },
+      {
+        "segment": "cart_no_purchase",
+        "users": 488221,
+        "avg_active_days": 4.99,
+        "avg_events": 47.17,
+        "purchases": 0,
+        "gmv": 0.0
+      }
+    ],
+    "purchase": [
+      {
+        "segment": "non_purchase_user",
+        "users": 4619179,
+        "avg_active_days": 2.37,
+        "avg_events": 14.19,
+        "purchases": 0,
+        "gmv": 0.0
+      },
+      {
+        "segment": "new_purchase_in_nov",
+        "users": 350352,
+        "avg_active_days": 5.25,
+        "avg_events": 58.81,
+        "purchases": 636427,
+        "gmv": 183009286.39
+      },
+      {
+        "segment": "purchaser_churn_risk",
+        "users": 133308,
+        "avg_active_days": 2.63,
+        "avg_events": 25.23,
+        "purchases": 243076,
+        "gmv": 78677407.39
+      },
+      {
+        "segment": "reactivated_non_repeat",
+        "users": 122524,
+        "avg_active_days": 8.22,
+        "avg_events": 78.59,
+        "purchases": 205718,
+        "gmv": 52767710.76
+      },
+      {
+        "segment": "repeat_purchaser",
+        "users": 91286,
+        "avg_active_days": 10.63,
+        "avg_events": 118.31,
+        "purchases": 574567,
+        "gmv": 190697988.23
+      }
+    ],
+    "action": [
+      {
+        "segment": "monitor",
+        "users": 2741100,
+        "avg_active_days": 2.48,
+        "avg_events": 13.43,
+        "purchases": 0,
+        "gmv": 0.0
+      },
+      {
+        "segment": "winback_candidate",
+        "users": 1620532,
+        "avg_active_days": 1.52,
+        "avg_events": 7.67,
+        "purchases": 243076,
+        "gmv": 78677407.39
+      },
+      {
+        "segment": "high_intent_unconverted",
+        "users": 390855,
+        "avg_active_days": 5.14,
+        "avg_events": 50.33,
+        "purchases": 0,
+        "gmv": 0.0
+      },
+      {
+        "segment": "new_buyer_nurture",
+        "users": 350352,
+        "avg_active_days": 5.25,
+        "avg_events": 58.81,
+        "purchases": 636427,
+        "gmv": 183009286.39
+      },
+      {
+        "segment": "repeat_purchase_candidate",
+        "users": 122524,
+        "avg_active_days": 8.22,
+        "avg_events": 78.59,
+        "purchases": 205718,
+        "gmv": 52767710.76
+      },
+      {
+        "segment": "loyal_buyer",
+        "users": 91286,
+        "avg_active_days": 10.63,
+        "avg_events": 118.31,
+        "purchases": 574567,
+        "gmv": 190697988.23
+      }
+    ],
+    "value_tiers": [
+      {
+        "value_tier": "top_20_value",
+        "users": 139494,
+        "purchases": 781786,
+        "gmv": 364222233.81,
+        "avg_user_gmv": 2611.02,
+        "avg_active_days": 7.54
+      },
+      {
+        "value_tier": "high_value",
+        "users": 139494,
+        "purchases": 312363,
+        "gmv": 77899398.9,
+        "avg_user_gmv": 558.44,
+        "avg_active_days": 5.81
+      },
+      {
+        "value_tier": "mid_value",
+        "users": 139494,
+        "purchases": 219956,
+        "gmv": 36974403.71,
+        "avg_user_gmv": 265.06,
+        "avg_active_days": 5.3
+      },
+      {
+        "value_tier": "low_value",
+        "users": 139494,
+        "purchases": 183092,
+        "gmv": 19368317.41,
+        "avg_user_gmv": 138.85,
+        "avg_active_days": 5.26
+      },
+      {
+        "value_tier": "bottom_20_value",
+        "users": 139494,
+        "purchases": 162591,
+        "gmv": 6688038.94,
+        "avg_user_gmv": 47.94,
+        "avg_active_days": 5.96
+      }
+    ],
+    "category_affinity": [
+      {
+        "category_key": "electronics.smartphone",
+        "engaged_users": 2438786,
+        "purchase_users": 322110,
+        "category_user_purchase_rate": 0.132078,
+        "views": 25451835,
+        "carts": 1709731,
+        "purchases": 720665,
+        "gmv": 334871284.98
+      },
+      {
+        "category_key": "electronics.video.tv",
+        "engaged_users": 390143,
+        "purchase_users": 32584,
+        "category_user_purchase_rate": 0.083518,
+        "views": 3127266,
+        "carts": 142691,
+        "purchases": 51839,
+        "gmv": 20880559.02
+      },
+      {
+        "category_key": "computers.notebook",
+        "engaged_users": 297344,
+        "purchase_users": 20389,
+        "category_user_purchase_rate": 0.06857,
+        "views": 3209430,
+        "carts": 74724,
+        "purchases": 34023,
+        "gmv": 19658316.96
+      },
+      {
+        "category_key": "electronics.clocks",
+        "engaged_users": 441042,
+        "purchase_users": 24605,
+        "category_user_purchase_rate": 0.055788,
+        "views": 3267223,
+        "carts": 89633,
+        "purchases": 41143,
+        "gmv": 11371042.72
+      },
+      {
+        "category_key": "appliances.kitchen.washer",
+        "engaged_users": 268515,
+        "purchase_users": 23074,
+        "category_user_purchase_rate": 0.085932,
+        "views": 2145086,
+        "carts": 92264,
+        "purchases": 35920,
+        "gmv": 10460552.92
+      },
+      {
+        "category_key": "electronics.audio.headphone",
+        "engaged_users": 475225,
+        "purchase_users": 42128,
+        "category_user_purchase_rate": 0.088649,
+        "views": 2663452,
+        "carts": 182276,
+        "purchases": 71337,
+        "gmv": 9208629.48
+      },
+      {
+        "category_key": "appliances.kitchen.refrigerators",
+        "engaged_users": 264479,
+        "purchase_users": 16948,
+        "category_user_purchase_rate": 0.064081,
+        "views": 2225429,
+        "carts": 65228,
+        "purchases": 24260,
+        "gmv": 8552734.31
+      },
+      {
+        "category_key": "2053013553559896355",
+        "engaged_users": 554008,
+        "purchase_users": 71586,
+        "category_user_purchase_rate": 0.129215,
+        "views": 4776821,
+        "carts": 277667,
+        "purchases": 111832,
+        "gmv": 6956439.38
+      },
+      {
+        "category_key": "2053013563651392361",
+        "engaged_users": 277103,
+        "purchase_users": 14710,
+        "category_user_purchase_rate": 0.053085,
+        "views": 2171796,
+        "carts": 38832,
+        "purchases": 24606,
+        "gmv": 5279694.42
+      },
+      {
+        "category_key": "appliances.environment.vacuum",
+        "engaged_users": 272856,
+        "purchase_users": 23019,
+        "category_user_purchase_rate": 0.084363,
+        "views": 2217058,
+        "carts": 82099,
+        "purchases": 30571,
+        "gmv": 4478737.03
+      },
+      {
+        "category_key": "2053013563584283495",
+        "engaged_users": 168946,
+        "purchase_users": 7031,
+        "category_user_purchase_rate": 0.041617,
+        "views": 714516,
+        "carts": 17379,
+        "purchases": 11967,
+        "gmv": 4345308.6
+      },
+      {
+        "category_key": "2053013561218695907",
+        "engaged_users": 115659,
+        "purchase_users": 5910,
+        "category_user_purchase_rate": 0.051098,
+        "views": 459857,
+        "carts": 24105,
+        "purchases": 9596,
+        "gmv": 3832309.79
+      },
+      {
+        "category_key": "electronics.tablet",
+        "engaged_users": 130688,
+        "purchase_users": 7640,
+        "category_user_purchase_rate": 0.05846,
+        "views": 766065,
+        "carts": 31426,
+        "purchases": 11741,
+        "gmv": 3131226.79
+      },
+      {
+        "category_key": "2053013557024391671",
+        "engaged_users": 181661,
+        "purchase_users": 3923,
+        "category_user_purchase_rate": 0.021595,
+        "views": 1124000,
+        "carts": 11171,
+        "purchases": 6023,
+        "gmv": 2908321.01
+      },
+      {
+        "category_key": "2053013563970159485",
+        "engaged_users": 135244,
+        "purchase_users": 7957,
+        "category_user_purchase_rate": 0.058834,
+        "views": 1207169,
+        "carts": 31066,
+        "purchases": 11241,
+        "gmv": 2817119.73
+      },
+      {
+        "category_key": "2053013563693335403",
+        "engaged_users": 188748,
+        "purchase_users": 9640,
+        "category_user_purchase_rate": 0.051073,
+        "views": 1354197,
+        "carts": 25461,
+        "purchases": 15937,
+        "gmv": 2676644.11
+      },
+      {
+        "category_key": "computers.desktop",
+        "engaged_users": 157293,
+        "purchase_users": 4726,
+        "category_user_purchase_rate": 0.030046,
+        "views": 1091654,
+        "carts": 16077,
+        "purchases": 7013,
+        "gmv": 2673459.68
+      },
+      {
+        "category_key": "2053013552259662037",
+        "engaged_users": 37105,
+        "purchase_users": 2486,
+        "category_user_purchase_rate": 0.066999,
+        "views": 289848,
+        "carts": 8933,
+        "purchases": 3965,
+        "gmv": 2075864.2
+      },
+      {
+        "category_key": "2053013560555995845",
+        "engaged_users": 34975,
+        "purchase_users": 1169,
+        "category_user_purchase_rate": 0.033424,
+        "views": 187258,
+        "carts": 4692,
+        "purchases": 2162,
+        "gmv": 1716456.57
+      },
+      {
+        "category_key": "furniture.living_room.sofa",
+        "engaged_users": 106184,
+        "purchase_users": 1911,
+        "category_user_purchase_rate": 0.017997,
+        "views": 632899,
+        "carts": 6521,
+        "purchases": 2646,
+        "gmv": 1434302.02
+      },
+      {
+        "category_key": "2053013556168753601",
+        "engaged_users": 209178,
+        "purchase_users": 9420,
+        "category_user_purchase_rate": 0.045033,
+        "views": 1355446,
+        "carts": 23024,
+        "purchases": 12443,
+        "gmv": 1374824.77
+      },
+      {
+        "category_key": "2053013553853497655",
+        "engaged_users": 189704,
+        "purchase_users": 11290,
+        "category_user_purchase_rate": 0.059514,
+        "views": 1100973,
+        "carts": 34175,
+        "purchases": 16706,
+        "gmv": 1343700.38
+      },
+      {
+        "category_key": "apparel.shoes",
+        "engaged_users": 355644,
+        "purchase_users": 9188,
+        "category_user_purchase_rate": 0.025835,
+        "views": 2596322,
+        "carts": 40074,
+        "purchases": 14395,
+        "gmv": 1263447.26
+      },
+      {
+        "category_key": "furniture.living_room.cabinet",
+        "engaged_users": 129358,
+        "purchase_users": 3154,
+        "category_user_purchase_rate": 0.024382,
+        "views": 839506,
+        "carts": 9024,
+        "purchases": 4522,
+        "gmv": 1102203.77
+      },
+      {
+        "category_key": "computers.peripherals.printer",
+        "engaged_users": 51564,
+        "purchase_users": 3657,
+        "category_user_purchase_rate": 0.070922,
+        "views": 354741,
+        "carts": 13585,
+        "purchases": 5194,
+        "gmv": 1041815.55
+      },
+      {
+        "category_key": "appliances.sewing_machine",
+        "engaged_users": 55124,
+        "purchase_users": 3589,
+        "category_user_purchase_rate": 0.065108,
+        "views": 414156,
+        "carts": 13867,
+        "purchases": 4848,
+        "gmv": 1013718.13
+      },
+      {
+        "category_key": "auto.accessories.player",
+        "engaged_users": 140724,
+        "purchase_users": 5888,
+        "category_user_purchase_rate": 0.041841,
+        "views": 920930,
+        "carts": 13936,
+        "purchases": 8440,
+        "gmv": 1010449.43
+      },
+      {
+        "category_key": "furniture.bedroom.bed",
+        "engaged_users": 168991,
+        "purchase_users": 3597,
+        "category_user_purchase_rate": 0.021285,
+        "views": 874801,
+        "carts": 11202,
+        "purchases": 5123,
+        "gmv": 938268.93
+      },
+      {
+        "category_key": "2053013553526341921",
+        "engaged_users": 119113,
+        "purchase_users": 2486,
+        "category_user_purchase_rate": 0.020871,
+        "views": 504489,
+        "carts": 10668,
+        "purchases": 3577,
+        "gmv": 912817.71
+      },
+      {
+        "category_key": "kids.carriage",
+        "engaged_users": 65624,
+        "purchase_users": 3402,
+        "category_user_purchase_rate": 0.051841,
+        "views": 553300,
+        "carts": 9463,
+        "purchases": 4955,
+        "gmv": 845653.47
+      }
+    ]
+  },
+  "recommended_actions": [
+    {
+      "segment": "monitor",
+      "users": 2741100,
+      "recommended_action": "Keep as baseline population for trend monitoring and future segmentation refinement.",
+      "evidence": "2,741,100 users; 0 purchase events; GMV 0.00."
+    },
+    {
+      "segment": "winback_candidate",
+      "users": 1620532,
+      "recommended_action": "Use lightweight reactivation campaigns; validate channel cost before scaling.",
+      "evidence": "1,620,532 users; 243,076 purchase events; GMV 78,677,407.39."
+    },
+    {
+      "segment": "high_intent_unconverted",
+      "users": 390855,
+      "recommended_action": "Prioritize cart recovery, price assurance, and personalized product reminders.",
+      "evidence": "390,855 users; 0 purchase events; GMV 0.00."
+    },
+    {
+      "segment": "new_buyer_nurture",
+      "users": 350352,
+      "recommended_action": "Guide first-time buyers toward second purchase with category affinity and service messaging.",
+      "evidence": "350,352 users; 636,427 purchase events; GMV 183,009,286.39."
+    },
+    {
+      "segment": "repeat_purchase_candidate",
+      "users": 122524,
+      "recommended_action": "Use replenishment, cross-sell, or membership benefits to convert active prior buyers.",
+      "evidence": "122,524 users; 205,718 purchase events; GMV 52,767,710.76."
+    },
+    {
+      "segment": "loyal_buyer",
+      "users": 91286,
+      "recommended_action": "Protect experience and use premium category recommendations rather than broad discounts.",
+      "evidence": "91,286 users; 574,567 purchase events; GMV 190,697,988.23."
+    }
+  ],
+  "caveats": [
+    "This layer publishes aggregate segment metrics only; user-level features are not exported.",
+    "Observed-new users are new to the downloaded two-month window, not guaranteed new customers.",
+    "Propensity segments are rule-based proxies; supervised propensity models require labels and future validation windows.",
+    "LTV is approximated by observed purchase GMV because margin, cost, and longer purchase history are unavailable."
+  ]
+}

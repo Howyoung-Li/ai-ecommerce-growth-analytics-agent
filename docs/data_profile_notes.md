@@ -113,6 +113,7 @@ Generated artifacts:
 - `artifacts/dashboard/anomalies.json`
 - `artifacts/dashboard/ai_brief.json`
 - `artifacts/dashboard/retention.json`
+- `artifacts/dashboard/user_profile.json`
 - `artifacts/dashboard/attribution.json`
 - `artifacts/dashboard/anomaly_drivers.json`
 
@@ -200,3 +201,18 @@ Smartphone deep-dive notes:
 - neighboring dates contain normal purchase events, including 22,124 on 2019-11-14 and 68,247 on 2019-11-16
 - this pattern is more consistent with a source data logging gap for purchase events than with true zero demand
 - GMV, purchase, and view-to-purchase anomalies on 2019-11-15 are flagged as `data_quality`
+
+User profile and propensity layer notes:
+
+- the profile layer covers 5,316,649 observed users across the two downloaded months
+- 697,470 users purchased at least once; 488,221 users carted but did not purchase
+- 1,401,758 users were active in both October and November and are labeled retained active
+- 1,620,532 users were active in October but absent from November and are labeled observed churn-risk candidates
+- 2,294,359 users appeared in November but not in October; these are observed-new-to-dataset users, not confirmed new customers
+- 390,855 users are high-intent unconverted users based on November cart activity without observed purchase
+- 122,524 users are repeat-purchase candidates: prior October purchasers who stayed active in November but did not buy again
+- 91,286 users purchased in both months and are labeled loyal buyers
+- buyer value tiers are based on observed purchase GMV quintiles; the top 20% buyer tier contributes 364,222,233.81 GMV
+- electronics smartphone is the largest affinity category by GMV, with 2,438,786 engaged users and a 13.21% category-level user purchase rate
+- these propensity labels are rule-based proxies designed for portfolio analysis and dashboard interpretation; supervised propensity modeling would require future-window labels and validation
+- the dashboard exports aggregate segment counts only and does not publish user-level features, IDs, or session paths

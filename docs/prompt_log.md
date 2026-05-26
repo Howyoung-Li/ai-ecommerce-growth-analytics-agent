@@ -235,3 +235,21 @@ Output produced: Updated anomaly quality flags and documentation note for the 20
 Validation: Raw and processed checks both show 0 purchase events on 2019-11-15, while view and cart events are present; GMV, purchase, and view-to-purchase anomalies now show `data_quality`.
 
 Follow-up: Exclude or annotate data-quality dates in future model training and business summaries.
+
+### 2026-05-26 - User Profile And Propensity Layer
+
+Task: Add user profile, lifecycle, value tier, category affinity, and propensity proxy analysis for user-operation data science roles.
+
+Agent/role: Codex as user growth analytics engineer.
+
+Prompt summary: Extend the project with a user-level aggregate profile layer that supports user understanding, segmentation, value identification, behavior prediction proxies, and strategy recommendations without exporting raw user data.
+
+Allowed files: `scripts/`, `artifacts/dashboard/`, `dashboard/`, `README.md`, `docs/`
+
+Inputs used: Processed Parquet event store, `user_id`, event types, category keys, purchase prices, October and November activity windows.
+
+Output produced: `scripts/analyze_user_profile_layer.py`, `artifacts/dashboard/user_profile.json`, Profiles dashboard tab, README output list, validation checklist coverage, and data profile notes.
+
+Validation: Generated aggregate-only user profile JSON; dashboard loads user profile metrics, action segments, lifecycle segments, value tiers, category affinity, and modeling caveats.
+
+Follow-up: Convert rule-based propensity proxies into supervised models only after defining future-window labels, leakage-safe train/test splits, and lift evaluation.
